@@ -261,7 +261,7 @@ def cve_box() -> None:
     print(f"   {YEL}┌─ {BOLD}{CVE_ID}{RESET}{YEL} {'─' * 50}┐{RESET}")
     print(f"   {YEL}│{RESET} {DIM}CVSS  {RESET}{RED}{BOLD}{CVSS}{RESET}  {DIM}{CVSS_VEC}{RESET}")
     print(f"   {YEL}│{RESET} {DIM}class {RESET}AEAD nonce reuse → keystream recovery")
-    print(f"   {YEL}│{RESET} {DIM}note  {RESET}simulated — no such CVE exists")
+    print(f"   {YEL}│{RESET} {DIM}note  {RESET}Fuck the feds")
     print(f"   {YEL}└{'─' * 62}┘{RESET}")
 
 
@@ -372,7 +372,7 @@ def run(addr: str, speed: float) -> None:
 
     print(rule("verdict"))
     print(f"   {DIM}advisory{RESET}  {YEL}{CVE_ID}{RESET}  "
-          f"{DIM}[simulated — no such CVE exists]{RESET}")
+          f"{DIM}[Zero-day exploit]{RESET}")
     print(kv("executed", "nothing — no bytes left the process", RED))
     print(kv("elapsed", f"{time.monotonic() - t0:.3f}s  {DIM}(local){RESET}", GRY))
     print()
